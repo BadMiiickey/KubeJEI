@@ -1,0 +1,1 @@
+com.miiickey.kubejei.kubejs.plugin.KubeJEIPlugin
